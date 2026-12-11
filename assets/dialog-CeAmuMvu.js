@@ -1,0 +1,1 @@
+function e(e){let t=e.querySelector(`video`);return e.querySelector(`[data-zu-dialog]`).addEventListener(`click`,()=>e.close()),e.addEventListener(`click`,t=>{t.target===e&&e.close()}),e.addEventListener(`close`,()=>{t.pause(),t.removeAttribute(`src`),t.load()}),t}export{e as t};

@@ -1,0 +1,1 @@
+import{S as e,x as t}from"./data-DiZUHYL5.js";import{a as n,i as r,n as i}from"./gemeinsam-CfoLIz79.js";r(),i(`.dk`).forEach(e=>e.classList.add(`an`)),n||i(`.so-stadt`).forEach(t=>e.from(t,{y:50,opacity:0,duration:.9,ease:`power3.out`,scrollTrigger:{trigger:t,start:`top 90%`}})),addEventListener(`load`,()=>t.refresh());

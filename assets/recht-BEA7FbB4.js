@@ -1,0 +1,1 @@
+import{S as e,f as t}from"./data-DiZUHYL5.js";import{i as n,n as r}from"./gemeinsam-CfoLIz79.js";n(),r(`.recht [data-mail]`).forEach(e=>e.textContent=t.mail),e.timeline().from(`.recht > .label, .recht > h1`,{y:30,opacity:0,duration:.9,stagger:.1,ease:`power3.out`}).from(`.nav > *`,{y:-20,opacity:0,duration:.8,stagger:.08},.1);
